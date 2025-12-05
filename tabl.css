@@ -1,0 +1,177 @@
+
+.navbar{
+  background: #504d4d71;
+  position: fixed;
+  top:0;
+  left:0;
+  width: 100%;
+  padding: 20px 0;
+  z-index: 1000;
+  color: blanchedalmond;
+}
+.navbar a {
+  color:aliceblue;
+  margin: 0 15px;
+}
+body{
+  background :url(./miki.jpg);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1.5rem 0;
+  
+}
+h2{
+  font-size: 3rem;
+  text-align: center;
+  color:#852020;
+  text-shadow: 0 0 20px rgba(255, 5, 5, 0.8);
+  text-decoration: underline;
+  font-size: 120px;
+  margin-top: 50px;
+ 
+  
+}
+
+h2:hover {
+  border-color: #ff0000;
+  text-shadow: 0 0 25px #ffffff, 0 0 50px rgb(236, 231, 231);
+  transform: scale(1.05);
+  transition: 0.5s ease;
+  text-decoration-line: overline;
+  font-size: 200px;
+}
+#nomInput {
+  color: rgb(255, 0, 0);
+}
+#listenoms{
+  color: antiquewhite;
+}
+
+button {
+  background-color: rgb(248, 0, 54);
+  color : rgb(0, 0, 0);
+  border-radius: 50px;
+  border:2px solid  rgb(245, 242, 242);
+
+  &:hover {
+    transform: scale(1.05);
+    transition: 0.5s ease;
+    text-decoration-line: overline;
+    font-size: 10px;
+  }
+
+  &:active {
+
+  }
+
+}
+#cardBox {
+  justify-content: center;
+  width: 750px;
+  margin: 40px auto;
+  padding: 55px;
+  text-align: center;
+  background: #111;
+  border: 4px solid #b30000; 
+border-radius: 15px ;
+  box-shadow: 0 0 20px rgba(179, 0, 0, 0.8);
+  position: relative;
+  font-family: "Georgia", serif;
+  color: #fff;
+  top: 155px;
+  
+
+}
+
+
+#cardBox::before,
+#cardBox::after {
+  content: "♠ ♥ ♦ ♣";
+  font-size: 3rem;
+  font-weight: bold;
+  color: #b30000;
+  position: absolute;
+  opacity: 0.7;
+}
+
+#cardBox::before {
+  top: 8px;
+  left: 10px;
+}
+
+#cardBox::after {
+  bottom: 8px;
+  right: 10px;
+
+}
+
+
+#cardBox:hover {
+  border-color: #ff0000;
+  box-shadow: 0 0 25px #ff0000, 0 0 50px rgba(255, 0, 0, 0.8);
+  transform: scale(1.03);
+  transition: 0.3s ease;
+ width: 900px;
+}
+
+
+
+h3{
+  font-size: 1rem;
+  text-align: center;
+  color:#852020;
+  text-shadow: 0 0 20px rgba(255, 5, 5, 0.8);
+  text-decoration: underline;
+  font-size: 50px;
+  margin-top: 120px;
+ 
+  
+}
+#smallbox {
+  justify-content: center;
+  width: 750px;
+  margin: 40px auto;
+  padding: 55px;
+  text-align: center;
+  background:transparent;
+  border: 4px solid #b30000; 
+border-radius: 15px ;
+  box-shadow: 0 0 20px rgba(179, 0, 0, 0.8);
+  position: relative;
+  font-family: "Georgia", serif;
+  color: #fff;
+  top: 155px;
+
+}
+
+#smallbox::before,
+#smallbox::after {
+  content: "♠ ♥ ♦ ♣";
+  font-size: 3rem;
+  font-weight: bold;
+  color: #b30000;
+  position: absolute;
+  opacity: 0.8;
+}
+
+#smallbox::before {
+  top: 8px;
+  left: 10px;
+}
+
+#smallbox::after {
+  bottom: 8px;
+  right: 10px;
+}
+
+#smallbox:hover {
+  border-color: #ff0000;
+  box-shadow: 0 0 25px #ff0000, 0 0 50px rgba(255, 0, 0, 0.8);
+  transform: scale(1.03);
+  transition: 0.3s ease;
+ width: 900px;
+ background:black ;
+}

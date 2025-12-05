@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercice</title>
+  <script defer src="./exo-1g.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="inscription.html"> 〠 Inscription 〠 </a>
+    <a href="tableau.html"> ꐕ Joueurs ꐕ </a>
+    
+  </nav>
+  <h1 >Zero Hour</h1>
+  <div id="cardBox">
+  <div id=" Les niveaux ">
+    <button id="btnfacile">Facile</button>
+    <button id="btnmoyen">Moyen</button>
+    <button id="btndifficile">Difficile</button>
+  </div>
+  <p>Trouvez le nombre entre 1 et <span id="max">...</span> ♡</p>
+ 
+  <input type="number" id="proposition" placeholder="Entrez un nombre">
+  <button onclick="verifier()">Go</button>
+  <div id="resultat"></div>
+  <div id="tentatives"></div>
+</div>
+</body>
+</html>

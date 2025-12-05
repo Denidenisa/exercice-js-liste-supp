@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>formulaire</title>
+  <link rel="stylesheet" href="style-i.css">
+</head>
+<body>
+</div>
+<nav class="navbar">
+  <a href="ex-1g.html"> ♨ Jeu ♨</a>
+  <a href="tableau.html"> ꐕ Joueurs ꐕ </a>
+  
+</nav>
+<h1> Formulaire d'inscription</h1>
+<main>
+  <form method="post" action="javascript:void(0)">
+    <div>
+      <label for="lastname">Nom</label>
+      <input autofocus id="lastname" name="lastname" placeholder="ex:Jager" type="text"  required>
+    </div>
+
+    <div>
+      <label for="firstname">Prénom</label>
+
+      <input id="firstname" name="firstname" placeholder="Prénom" type="text" required>
+  </div>
+
+  <div>
+    <label for="chosefav">Un objet ou un être-vivant préféré :</label>
+
+    <input id="favNumber" name="favNumber" placeholder=" ex:Soeur"  type="text"  required>
+</div>
+
+<div>
+  <label for="email">Email :</label>
+
+  <input id="email" name="email" placeholder="Email" type="email" required>
+</div>
+
+<div>
+  <label for="password">Mot de passe</label>
+
+  <input id="password" name="password" placeholder="Mot de passe" type="password">
+</div>
+
+<div>
+  <label for="tel">Téléphone</label>
+
+  <input id="tel" name="tel" placeholder="Numéro de téléphone" type="tel">
+</div>
+
+<div>
+  <label for="birthdate">Date de naissance :</label>
+
+  <input min="" id="birthdate" name="birthdate" type="date">
+</div>
+
+<div>
+  <input id="conditions" name="conditions" type="checkbox">
+  <label for="conditions">J'accepte les conditions </label>
+</div>
+
+<div>
+  <input id="newsletter" name="newsletter" type="checkbox" >
+  <label for="newsletter">Oui, je souhaite m'inscrire au jeu.</label>
+</div>
+
+<div>
+  <p>Quel est votre genre ?</p>
+
+  <input id="male" name="gender" value="h" type="radio">
+  <label for="male">Homme</label>
+
+  <input id="female" name="gender" value="f" type="radio">
+  <label for="female">Femme</label>
+
+  <input id="other" name="gender" value="o" type="radio">
+  <label for="other">Autre</label>
+   
+</div>
+<div>
+  <label for="peur">Quelle est votre peur ?</label>
+
+  <select name="peur" id="peur" >
+    
+      <option selected hidden value="">Choisissez une Peur </option>
+      <optgroup label="Les 3 grandes Peurs"  ></optgroup>
+          <option value="la mort">La mort</option>
+          <option value="échouer">Echouer</option>
+          <option value="l'abandon">Abandon</option>
+      </optgroup>
+  </select>
+</div>
+<div>
+  <label for="com">Pourquoi voulez-vous participer à ce jeu? </label>
+
+  <textarea spellcheck="true" rows="3" cols="50" name="comment" id="com"></textarea>
+</div>
+<button>Envoyer</button>
+            <button type="reset">Effacer</button>
+            
+  </form>
+</main>
+
+</body>
+</html>

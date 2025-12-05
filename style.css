@@ -1,0 +1,87 @@
+
+
+
+.navbar{
+  background: #504d4d71;
+  position: fixed;
+  top:0;
+  left:0;
+  width: 100%;
+  padding: 20px 0;
+  z-index: 1000;
+  color: blanchedalmond;
+}
+.navbar a {
+  color:aliceblue;
+  margin: 0 15px;
+}
+body{
+  background :url(./Poker.jpg);
+  background-size: cover;
+  background-position: center;
+}
+h1{
+  font-size: 3rem;
+  text-align: center;
+  color:#b30000;
+  text-shadow: 0 0 20px rgba(179, 0, 0, 0.8);
+  text-decoration: underline;
+  font-size: 120px;
+  margin-top: 150px;
+ 
+  
+}
+h1:hover {
+  border-color: #ff0000;
+  text-shadow: 0 0 25px #ff0000, 0 0 50px rgba(255, 0, 0, 0.911);
+  transform: scale(1.05);
+  transition: 0.5s ease;
+  text-decoration-line: overline;
+  font-size: 200px;
+}
+#cardBox {
+  justify-content: center;
+  width: 350px;
+  margin: 40px auto;
+  padding: 25px;
+  text-align: center;
+  background: #111;
+  border: 4px solid #b30000; 
+border-radius: 15px ;
+  box-shadow: 0 0 20px rgba(179, 0, 0, 0.8);
+  position: relative;
+  font-family: "Georgia", serif;
+  color: #fff;
+  top: 155px;
+
+}
+
+
+#cardBox::before,
+#cardBox::after {
+  content: "♠ ♥ ♦ ♣";
+  font-size: 1rem;
+  font-weight: bold;
+  color: #b30000;
+  position: absolute;
+  opacity: 0.7;
+}
+
+#cardBox::before {
+  top: 8px;
+  left: 10px;
+}
+
+#cardBox::after {
+  bottom: 8px;
+  right: 10px;
+}
+
+
+#cardBox:hover {
+  border-color: #ff0000;
+  box-shadow: 0 0 25px #ff0000, 0 0 50px rgba(255, 0, 0, 0.8);
+  transform: scale(1.03);
+  transition: 0.3s ease;
+ width: 700px;
+}
